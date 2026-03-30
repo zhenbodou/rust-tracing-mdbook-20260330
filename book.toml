@@ -12,5 +12,5 @@ build-dir = "book"
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = ""
+git-repository-url = "https://github.com/zhenbodou/rust-tracing-mdbook-20260330"
 site-url = "/rust-tracing-mdbook-20260330/"
