@@ -1,0 +1,15 @@
+# Summary
+
+- [Rust Tracing 从入门到生产实践](README.md)
+- [为什么是 tracing](01-observability.md)
+- [核心心智模型](02-mental-model.md)
+- [5 分钟快速上手](03-quickstart.md)
+- [Subscriber、Registry 与 Layer](04-subscriber-layer.md)
+- [过滤、格式化与输出](05-filter-format-output.md)
+- [异步、Tokio 与上下文传播](06-async-context.md)
+- [错误、诊断与回溯](07-errors.md)
+- [tracing 生态 crate 地图](08-ecosystem.md)
+- [OpenTelemetry 与分布式追踪](09-opentelemetry.md)
+- [生产环境设计准则](10-production.md)
+- [生产级示例拆解](11-example.md)
+- [排障清单与速查表](12-troubleshooting.md)

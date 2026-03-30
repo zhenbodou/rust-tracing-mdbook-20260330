@@ -1,0 +1,16 @@
+[book]
+authors = ["Codex"]
+language = "zh-CN"
+multilingual = false
+src = "src"
+title = "Rust Tracing 从入门到生产实践"
+description = "一本围绕 Rust tracing 生态的中文实战 mdBook，从基础概念到生产级可观测性设计。"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = ""
+site-url = "/rust-tracing-mdbook-20260330/"

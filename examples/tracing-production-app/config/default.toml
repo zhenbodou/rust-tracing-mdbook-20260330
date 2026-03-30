@@ -1,0 +1,10 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+request_timeout_secs = 5
+
+[application]
+name = "tracing-production-app"
+environment = "development"
+instance_id = "tracing-book-demo-1"
+public_url = "http://127.0.0.1:8080"
